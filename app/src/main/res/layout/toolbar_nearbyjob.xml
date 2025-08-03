@@ -1,0 +1,19 @@
+<!-- res/layout/toolbar_nearby_job.xml -->
+<androidx.appcompat.widget.Toolbar
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/toolbarNearbyJob"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/colorPrimary"
+    android:elevation="4dp"
+    android:padding="16dp">
+
+    <TextView
+        android:id="@+id/toolbarTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="NearbyJobs"
+        android:textColor="@android:color/white"
+        android:textSize="20sp"
+        android:fontFamily="@font/poppins_medium" />
+</androidx.appcompat.widget.Toolbar>

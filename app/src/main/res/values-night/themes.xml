@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Theme.NearbyJobs" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- In dark mode, swap background to dark and keep brand colors strong -->
+
+        <!-- Brand -->
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryVariant">@color/colorPrimaryDark</item>
+        <item name="colorOnPrimary">@color/colorButtonText</item>
+
+        <!-- Accent -->
+        <item name="colorSecondary">@color/colorAccent</item>
+        <item name="colorOnSecondary">@color/colorButtonText</item>
+
+        <!-- Backgrounds -->
+        <item name="android:colorBackground">#121212</item>
+        <item name="colorSurface">#1E1E1E</item>
+        <item name="colorOnSurface">@color/colorBackground</item>
+
+        <!-- Text -->
+        <item name="android:textColorPrimary">@color/colorBackground</item>
+        <item name="android:textColorSecondary">#B3B3B3</item>
+
+        <!-- Typography -->
+        <item name="android:fontFamily">@font/poppins</item>
+        <item name="fontFamily">@font/poppins</item>
+
+        <!-- Buttons & States -->
+        <item name="colorButtonNormal">@color/colorButtonBackground</item>
+        <item name="colorError">@color/colorError</item>
+    </style>
+
+</resources>

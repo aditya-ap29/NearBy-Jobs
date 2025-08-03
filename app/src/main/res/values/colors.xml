@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Brand Colors -->
+    <color name="colorPrimary">#6A1B9A</color> <!-- Deep Purple -->
+    <color name="colorPrimaryDark">#4A148C</color>
+    <color name="colorAccent">#00BFA5</color> <!-- Teal Accent -->
+
+    <!-- Backgrounds -->
+    <color name="colorBackground">#FFFFFF</color>
+    <color name="colorSurface">#F5F5F5</color>
+    <color name="light_purple">#EDE7F6</color>
+
+    <!-- Text Colors -->
+    <color name="colorTextPrimary">#212121</color>
+    <color name="colorTextSecondary">#757575</color>
+    <color name="colorLinkText">#00BFA5</color> <!-- Matching Accent -->
+
+    <!-- Input Fields -->
+    <color name="colorInputBackground">#EFEFEF</color>
+    <color name="colorInputBorder">#CCCCCC</color>
+    <color name="colorHintText">#9E9E9E</color>
+
+    <!-- Buttons -->
+    <color name="colorButtonText">#FFFFFF</color>
+    <color name="colorButtonBackground">#6A1B9A</color>
+
+    <!-- Warnings & Errors -->
+    <color name="colorError">#D32F2F</color>
+    <color name="colorSuccess">#388E3C</color>
+
+    <!-- Divider/Line/Border -->
+    <color name="colorDivider">#E0E0E0</color>
+
+    <color name="grayText">#7A7A7A</color>
+    <color name="tealAccent">#00BCD4</color>
+    <color name="forgotPurple">#7B1FA2</color>
+
+</resources>
